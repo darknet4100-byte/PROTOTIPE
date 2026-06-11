@@ -1,0 +1,752 @@
+/* RESET DASAR */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+/* BODY */
+
+body {
+
+    background-color: #02070d;
+
+    color: white;
+
+    font-family: "Orbitron", sans-serif;
+
+    overflow-x: hidden;
+
+}
+
+/* GRID BACKGROUND */
+
+body::before {
+
+    content: "";
+
+    position: fixed;
+
+    inset: 0;
+
+    background:
+
+        linear-gradient(
+            rgba(0,255,255,0.08) 1px,
+            transparent 1px
+        ),
+
+        linear-gradient(
+            90deg,
+            rgba(0,255,255,0.08) 1px,
+            transparent 1px
+        );
+
+    background-size: 50px 50px;
+
+    z-index: -2;
+
+}
+
+/* HERO */
+
+.hero{
+    
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding-left:200px;
+    
+    padding-right:8%;
+}
+
+/* KIRI */
+
+.left {
+
+    flex: 1;
+    margin: 10px;
+
+}
+
+/* MOBILE */
+@media (max-width: 320px) {
+    .left h1{
+        color: black;
+    }
+}
+
+
+.boot {
+
+    color: #00d9ff;
+
+    margin-bottom: 10px;
+
+    letter-spacing: 3px;
+
+}
+
+h1 {
+
+    font-size: 90px;
+
+    margin-bottom: 30px;
+
+}
+
+.role {
+
+    display: inline-block;
+
+    padding: 15px 30px;
+
+    color: #00d9ff;
+
+    border: 2px solid #00d9ff;
+
+    margin-bottom: 30px;
+
+    letter-spacing: 6px;
+
+    box-shadow:
+
+        0 0 10px #00d9ff,
+
+        0 0 20px #00d9ff;
+
+}
+
+.description {
+
+    line-height: 1.8;
+
+    max-width: 650px;
+
+    margin-bottom: 40px;
+
+    color: #dddddd;
+
+}
+
+/* BUTTON */
+
+.buttons {
+
+    display: flex;
+
+    gap: 0px;
+
+}
+
+.btn {
+
+    text-decoration: none;
+
+    color: #00d9ff;
+
+    border: 1px solid #00d9ff;
+
+    margin-right: 20px;
+
+    padding: 15px 30px;
+
+    transition: 0.3s;
+
+}
+
+.btn:hover {
+
+    background: #00d9ff;
+
+    color: black;
+
+}
+
+/* HUD */
+
+.right {
+
+    flex: 1;
+
+    display: flex;
+
+    justify-content: center;
+
+}
+
+.hud {
+
+    width: 450px;
+
+    height: 450px;
+
+    border: 2px solid #00d9ff;
+
+    position: relative;
+
+    box-shadow:
+
+        0 0 20px #00d9ff,
+
+        0 0 50px rgba(0,255,255,0.4);
+
+}
+
+/* CIRCLE */
+
+.circle {
+
+    position: absolute;
+
+    border-radius: 50%;
+
+}
+
+.circle-1{
+
+    width:350px;
+    height:350px;
+
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%, -50%);
+
+    border-radius:50%;
+
+    background:
+    conic-gradient(
+        from 40deg,
+        transparent 0deg,
+        transparent 10deg,
+        #00d9ff 10deg,
+        #00d9ff 360deg
+    );
+
+    mask:
+    radial-gradient(
+        farthest-side,
+        transparent calc(100% - 4px),
+        white calc(100% - 4px)
+    );
+
+    /*z-index:15;*/
+
+    box-shadow:
+        0 0 10px #00d9ff,
+        0 0 20px #00d9ff;
+
+}
+
+.circle-2{
+
+    width:300px;
+    height:300px;
+
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%, -50%);
+
+    border-radius:50%;
+
+    background:
+        conic-gradient(
+        from 40deg,
+        transparent 0deg,
+        transparent 10deg,
+        #00d9ff 10deg,
+        #00d9ff 360deg
+    );
+
+    mask:
+    radial-gradient(
+        farthest-side,
+        transparent calc(100% - 3px),
+        white calc(100% - 3px)
+    );
+
+    box-shadow:
+        0 0 10px #00d9ff,
+        0 0 20px #00d9ff;
+
+}
+
+/* FRAME */
+
+
+
+/* ANIMATION */
+
+@keyframes rotate {
+
+    from {
+
+        transform: translate(-50%, -50%) rotate(0deg);
+
+    }
+
+    to {
+
+        transform: translate(-50%, -50%) rotate(360deg);
+
+    }
+
+}
+
+@keyframes rotateReverse {
+
+    from {
+
+        transform: translate(-50%, -50%) rotate(360deg);
+
+    }
+
+    to {
+
+        transform: translate(-50%, -50%) rotate(0deg);
+
+    }
+
+}
+
+/* SCROLL ICON */
+
+.scroll {
+
+    position: absolute;
+
+    bottom: 30px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    color: #00d9ff;
+
+    font-size: 35px;
+
+}
+
+/* CYBER SIDEBAR */
+
+.cyber-sidebar {
+
+    position: fixed;
+
+    top: 0;
+    left: -260px;
+
+    width: 300px;
+    height: 100vh;
+
+    background: rgba(0, 8, 15, 0.95);
+
+    border-right: 1px solid #00d9ff;
+
+    backdrop-filter: blur(12px);
+
+    transition: 0.4s ease;
+
+    z-index: 9999;
+
+    overflow: hidden;
+}
+
+.cyber-sidebar.active {
+
+    left: 0;
+}
+
+/* SCAN LINE */
+
+.cyber-sidebar::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+    repeating-linear-gradient(
+        transparent,
+        transparent 3px,
+        rgba(0,217,255,0.03) 4px
+    );
+
+    pointer-events: none;
+}
+
+/* HEADER */
+
+.sidebar-header {
+
+    padding: 35px 25px;
+}
+
+.sidebar-header h2 {
+
+    color: #00d9ff;
+
+    letter-spacing: 6px;
+
+    font-size: 32px;
+
+    text-shadow:
+        0 0 10px #00d9ff,
+        0 0 20px #00d9ff;
+}
+
+.line {
+
+    width: 100%;
+    height: 1px;
+
+    margin-top: 25px;
+
+    background: rgba(0,217,255,0.3);
+}
+
+/* MENU */
+
+.cyber-sidebar ul {
+
+    list-style: none;
+
+    margin-top: 30px;
+}
+
+.cyber-sidebar li {
+
+    padding: 15px 25px;
+
+    transition: 0.3s;
+}
+
+.cyber-sidebar li a {
+
+    text-decoration: none;
+
+    color: #aaa;
+
+    letter-spacing: 3px;
+
+    font-size: 15px;
+
+    display: block;
+
+    transition: 0.3s;
+}
+
+.cyber-sidebar li:hover {
+
+    background: rgba(0,217,255,0.08);
+
+    border-left: 3px solid #00d9ff;
+}
+
+.cyber-sidebar li:hover a {
+
+    color: #00d9ff;
+
+    transform: translateX(8px);
+}
+
+.cyber-sidebar li.active {
+
+    border-left: 3px solid #00d9ff;
+}
+
+.cyber-sidebar li.active a {
+
+    color: #00d9ff;
+
+    text-shadow:
+        0 0 10px #00d9ff;
+}
+
+/* SENSOR KIRI */
+
+.sidebar-trigger {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 15px;
+    height: 100vh;
+
+    z-index: 10000;
+}
+
+/* LOGO */
+
+.hud-logo{
+
+    position:absolute;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%, -50%);
+
+    width:256px;
+
+    height:258px;
+
+    object-fit:contain;
+
+}
+
+.logo-ring.active{
+
+    animation:spinLogo 8s linear infinite;
+}
+
+.logo-ring.gyro{
+
+    animation:logoGyro 8s linear infinite;
+
+    transform-style:preserve-3d;
+    backface-visibility:hidden;
+}
+
+.hud-logo.active{
+
+    animation:spinLogo 8s linear infinite;
+}
+
+@keyframes spinLogo{
+
+    from{
+        transform:
+        translate(-50%, -50%)
+        rotate(0deg);
+    }
+
+    to{
+        transform:
+        translate(-50%, -50%)
+        rotate(360deg);
+    }
+
+}
+
+.circle-1.active{
+
+    animation: outerRing 8s linear infinite;
+}
+
+@keyframes outerRing{
+
+    from{
+
+        transform:
+        translate(-50%, -50%)
+        rotate(0deg);
+
+    }
+
+    to{
+
+        transform:
+        translate(-50%, -50%)
+        rotate(360deg);
+
+    }
+
+}
+
+.circle-2.active{
+
+    animation: innerRing 6s linear infinite;
+}
+
+@keyframes innerRing{
+
+    from{
+
+        transform:
+        translate(-50%, -50%)
+        rotate(360deg);
+
+    }
+
+    to{
+
+        transform:
+        translate(-50%, -50%)
+        rotate(0deg);
+
+    }
+
+}
+
+/* =========================
+   GYROSCOPE MODE
+========================= */
+
+.hud{
+
+    perspective:1200px;
+    transform-style:preserve-3d;
+
+}
+
+/* LOGO */
+
+.hud-logo.gyro{
+
+    animation: logoGyro 14s linear infinite;
+
+    transform-style: preserve-3d;
+
+    backface-visibility: hidden;
+
+}
+
+/* RING LUAR */
+
+.circle-1.gyro{
+
+    animation:outerGyro 4s linear infinite;
+    
+}
+
+/* RING DALAM */
+
+.circle-2.gyro{
+
+    animation:innerGyro 3s linear infinite;
+}
+
+
+/* =========================
+   KEYFRAMES
+========================= */
+
+/* LOGO KANAN ↔ KIRI */
+
+@keyframes logoGyro{
+
+    from{
+        transform:
+        translate(-50%, -50%)
+        rotateX(0deg)
+        rotateY(0deg)
+        rotateZ(0deg);
+    }
+
+    to{
+        transform:
+        translate(-50%, -50%)
+        rotateX(360deg)
+        rotateY(720deg)
+        rotateZ(360deg);
+    }
+
+}
+
+/* RING LUAR */
+
+@keyframes outerGyro{
+
+    0%{
+        transform:
+        translate(-50%, -50%)
+        rotateY(0deg)
+        rotateZ(0deg);
+    }
+
+    100%{
+        transform:
+        translate(-50%, -50%)
+        rotateY(360deg)
+        rotateZ(360deg);
+    }
+
+}
+
+/* RING DALAM */
+
+@keyframes innerGyro{
+
+    0%{
+        transform:
+        translate(-50%, -50%)
+        rotateX(0deg)
+        rotateZ(0deg);
+    }
+
+    100%{
+        transform:
+        translate(-50%, -50%)
+        rotateX(-360deg)
+        rotateZ(360deg);
+    }
+
+}
+
+/* BORDER LINE */
+
+.line{
+    position:absolute;
+    background:#00d9ff;
+    
+}
+
+.line.X{
+    width:100px;
+    height:4px;
+    top:0%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+
+.line.Z{
+    width:100px;
+    height:4px;
+    top:89%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+
+.line1{
+    position:absolute;
+    background:#00d9ff;
+
+}
+
+.line1.X1{
+    width:4px;
+    height:100px;
+    top:50%;
+    left:95%;
+    transform:translate(-50%,-50%);
+}
+
+.line1.Z1{
+    width:4px;
+    height:100px;
+    top:50%;
+    left:5%;
+    transform:translate(-50%,-50%);
+}
