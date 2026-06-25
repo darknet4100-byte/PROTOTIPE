@@ -79,13 +79,42 @@ body::before {
 
 }
 
-/* MOBILE */
+/* MOBILE S */
 @media (max-width: 320px) {
     .left h1{
-        color: black;
+        color: #00d9ff;
     }
 }
 
+/* MOBILE M */
+@media (max-width: 375px) {
+    
+}
+
+/* MOBILE L */
+@media (max-width: 425px) {
+    
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+    
+}
+
+/* LAPTOP */
+@media (max-width: 1024px) {
+    
+}
+
+/* LAPTOP L */
+@media (max-width: 1440px) {
+    
+}
+
+/* 4K */
+@media (max-width: 2560px) {
+    
+}
 
 .boot {
 
